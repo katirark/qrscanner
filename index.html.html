@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ranjan Katira AI/ML Profile</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #f1f5f9);
+    text-align: center;
+}
+
+header {
+    background: #0f172a;
+    color: white;
+    padding: 25px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    width: 90%;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+h3 {
+    color: #1d4ed8;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+#qrcode {
+    margin-top: 20px;
+}
+
+footer {
+    background: #0f172a;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🤖 AI / ML Student Career Portal</h1>
+<p>Created by Ranjan Katira</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h3>🎓 Student Details</h3>
+<p><b>Name:</b> Ranjan Katira</p>
+<p><b>University:</b> Noble University</p>
+<p><b>Course:</b> IMCL – Artificial Intelligence & Machine Learning</p>
+</div>
+
+<button onclick="showCareer()">Show Skills & Career Info</button>
+
+<div id="career"></div>
+
+<h2>📱 Scan QR Code</h2>
+<p>Scan to view this student profile</p>
+<div id="qrcode"></div>
+
+</div>
+
+<footer>
+© AI/ML Career Project – Ranjan Katira
+</footer>
+
+<!-- QR library -->
+<script src="https://github.com/katirark/rv/settings"></script>
+
+<script>
+
+const info = [
+
+{
+title: "Programming Languages",
+desc: "C, C++, Python — strong foundation for AI systems."
+},
+
+{
+title: "Python + NumPy",
+desc: "Used for AI computing, data processing, and ML models."
+},
+
+{
+title: "SQL Database",
+desc: "Stores AI datasets and project information."
+},
+
+{
+title: "Web Design",
+desc: "Build AI dashboards using HTML, CSS, JavaScript."
+},
+
+{
+title: "AI / ML Career Opportunities",
+desc: "AI Engineer • ML Developer • Data Scientist • Software Engineer • Robotics Engineer."
+},
+
+{
+title: "Job Skills",
+desc: "Problem solving, coding, data analysis, algorithm thinking, teamwork."
+}
+
+];
+
+function showCareer() {
+
+let output = "";
+
+info.forEach(item => {
+output += `
+<div class="card">
+<h3>${item.title}</h3>
+<p>${item.desc}</p>
+</div>`;
+});
+
+document.getElementById("career").innerHTML = output;
+
+}
+
+/* IMPORTANT:
+After hosting website, replace link below with real URL
+*/
+
+new QRCode(document.getElementById("qrcode"), {
+    text: "https://github.com/katirark/rv/settings",
+    width: 170,
+    height: 170
+});
+
+</script>
+
+</body>
+</html>
